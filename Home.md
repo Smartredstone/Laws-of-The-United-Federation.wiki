@@ -27,22 +27,25 @@ Infractions are petty crimes. Maximum sentences and fines issued by judge per on
 12 Diamonds (Max)
 Only two types of fines may be allotted per infraction.
 B. Misdemeanours
-Misdemeanours can be serious crimes but are usually intermediate. Maximum sentences and fines issued by judge per one Misdemeanour;
-30 Iron Ingots (Max)
-25 Gold Ingots (Max)
-20 Emeralds (Max)
-20 Diamonds (Max)
-Up to Pearled for a week (Max)
+Misdemeanours can be serious crimes but are usually intermediate. Maximum sentences and fines issued by judge per one Misdemeanour:
++ 30 Iron Ingots (Max)
++ 25 Gold Ingots (Max)
++ 20 Emeralds (Max)
++ 20 Diamonds (Max
++Up to Pearled for a week (Max)
+
 Only two types of fines and sentences may be allotted per misdemeanour
 C. Felonies
 Felonies are semi serious to serious crimes. Maximum sentences and fines issued by judge per one felony;
-40 Iron Ingots (Max)
-40 Gold Ingots (Max)
-30 Emeralds (Max)
-30 Diamond (Max)
-Up to Pearled for a month (Max)
++ 40 Iron Ingots (Max)
++ 40 Gold Ingots (Max)
++ 30 Emeralds (Max)
++ 30 Diamond (Max)
++ Up to Pearled for a month (Max)
+
 Only two types of fines and sentences may be allotted per Felony
-D. Great Felonies
+### D. Great Felonies
+
 Great Felonies are the absolute worst crimes you can commit in the United Federation.  Maximum sentences and fines issued by judge per one felony;
 100 Iron Ingots (Max)
 100 Gold Ingots (Max)
